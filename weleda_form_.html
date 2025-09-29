@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <title>Weleda — Форма зворотного зв’язку</title>
+  <style>
+            header {
+            text-align: center;
+      padding: 20px;
+      background: #2e7d32;
+      color: white;
+      margin-top: 40px;
+         }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+         }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.4;
+      margin: 0 auto;
+      max-width: 900px;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      gap: 1em;
+    }
+    footer {
+      padding: 20px;
+      margin-top: 40px;
+      text-align: left;
+    }
+    footer span {
+        display: block;
+      color: white;
+      text-align: center;
+      background: #2e7d32;
+    }
+  
+    form {
+      display: grid;
+      gap: 1rem;
+      padding: 1rem;
+      border: 1px solid #ccc;
+      border-radius: .5rem;
+      background: #f9f9f9;
+      margin-top: 2rem;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: .25rem;
+    }
+    input[type="text"], input[type="email"], textarea, select {
+      width: 100%;
+      padding: .5rem;
+      border: 1px solid #999;
+      border-radius: .25rem;
+      font-size: 1rem;
+    }
+    textarea { min-height: 100px; }
+    fieldset {
+      border: 1px solid #ccc;
+      padding: .5rem 1rem;
+      border-radius: .25rem;
+    }
+    legend { font-weight: bold; color: #2e7d32; }
+    button {
+      padding: .6rem 1.2rem;
+      border: none;
+      border-radius: .25rem;
+      background: #2e7d32;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover { background: #1b5e20; }
+
+  </style>
+</head>
+<body>
+  <header id="top">
+    <h1>Інтернет-магазин Weleda</h1>
+
+  <nav>
+    <ul>
+      <li><a href="#products">Продукти</a></li>
+      <li><a href="#offers">Акції</a></li>
+      <li><a href="#media">Огляди</a></li>
+    </ul>
+  </nav>
+</header>
+  <main>
+    <section id="feedback">
+      <h2>Форма зворотного зв’язку</h2>
+      <form aria-labelledby="form-title" aria-describedby="form-desc">
+        <h3 id="form-title">Напишіть нам</h3>
+        <p id="form-desc">Поля, позначені зірочкою (*), є обов’язковими.</p>
+
+        <div>
+          <label for="name">Ім’я *</label>
+          <input id="name" name="name" type="text" required aria-required="true" aria-describedby="name-error">
+          <div id="name-error"></div>
+        </div>
+
+        <div>
+          <label for="email">Електронна пошта *</label>
+          <input id="email" name="email" type="email" required aria-required="true" aria-describedby="email-error">
+          <div id="email-error"></div>
+        </div>
+
+        <div>
+          <label for="topic">Тема звернення *</label>
+          <select id="topic" name="topic" required aria-required="true" aria-describedby="topic-error">
+            <option value="">Оберіть тему…</option>
+            <option>Питання по продукту</option>
+            <option>Проблема з доставкою</option>
+            <option>Пропозиції/Побажання</option>
+          </select>
+          <div id="topic-error"></div>
+        </div>
+
+        <div>
+          <label for="message">Повідомлення *</label>
+          <textarea id="message" name="message" required aria-required="true" aria-describedby="message-error"></textarea>
+          <div id="message-error"></div>
+        </div>
+
+        <fieldset>
+          <legend>Як з вами зв’язатися? *</legend>
+          <div id="pref-error"></div>
+          <div>
+            <input type="radio" id="pref-email" name="pref" value="email" aria-describedby="pref-error">
+            <label for="pref-email">Електронна пошта</label>
+          </div>
+          <div>
+            <input type="radio" id="pref-phone" name="pref" value="phone" aria-describedby="pref-error">
+            <label for="pref-phone">Телефон</label>
+          </div>
+        </fieldset>
+
+        <div>
+          <input type="checkbox" id="consent" name="consent" required aria-required="true" aria-describedby="consent-error">
+          <label for="consent">Я погоджуюсь на обробку персональних даних *</label>
+          <div id="consent-error"></div>
+        </div>
+
+        <p>
+          <button type="submit">Надіслати</button>
+          <button type="reset">Очистити</button>
+        </p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>Умови доставки: протягом 2-4 робочих днів.</p>
+    <p>Контакти: info@weleda-shop.ua</p>
+    <p><a href="#top">Повернутися вгору</a></p>
+    <span>© 2025 Oleksandra Romanich Bondar Tymofii  Усі права захищені</span>
+  </footer>
+</body>
+</html>
